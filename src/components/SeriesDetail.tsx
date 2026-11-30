@@ -311,8 +311,23 @@ export const SeriesDetail: React.FC<SeriesDetailProps> = ({
               </div>
             </div>
 
-            {/* SUBSEQUENT PHOTOS: EXACT MATCHING ASPECT-[3/4] UNIFORM SIZE (die Bilder unter 1) */}
-            {subsequentPhotos.map((photo, index) => (
+            {/* SUBSEQUENT PHOTOS: DYNAMIC NATURAL ASPECT RATIO (Portrait 3/4 or Landscape 4/3) */}
+            {subsequentPhotos.map((photo, index) => {
+              const isLandscape =
+                photo.src.includes('solitaire_harmony_02') ||
+                photo.src.includes('solitaire_harmony_03') ||
+                photo.src.includes('solitaire_nd_awards_02') ||
+                photo.src.includes('solitaire_nd_awards_03') ||
+                photo.src.includes('solitaire_ipa_02') ||
+                photo.src.includes('solitaire_ipa_04') ||
+                photo.src.includes('solitaire_ipa_05') ||
+                photo.src.includes('solitaire_ipa_06') ||
+                photo.src.includes('solitaire_ipa_07') ||
+                photo.src.includes('solitaire_nd_short_02') ||
+                photo.src.includes('solitaire_nd_short_03') ||
+                photo.src.includes('solitaire_new_perspectives_02');
+
+              return (
               <div key={photo.id} className="space-y-4 pt-8 border-t border-stone-200 max-w-2xl sm:max-w-3xl mx-auto">
                 <div className="flex items-center justify-between text-xs text-stone-500 font-mono">
                   <span className="font-semibold text-amber-800">
@@ -335,7 +350,9 @@ export const SeriesDetail: React.FC<SeriesDetailProps> = ({
 
                 <div
                   onClick={() => onOpenLightbox(series.photos, index + 1)}
-                  className="group/photo relative rounded-xl overflow-hidden bg-stone-900 border border-stone-200/90 shadow-md cursor-pointer w-full aspect-[3/4] flex items-center justify-center select-none"
+                  className={`group/photo relative rounded-xl overflow-hidden bg-stone-900 border border-stone-200/90 shadow-md cursor-pointer w-full ${
+                    isLandscape ? 'aspect-[4/3] sm:aspect-[16/10]' : 'aspect-[3/4]'
+                  } flex items-center justify-center select-none`}
                 >
                   <img
                     src={resolveAsset(photo.src)}
@@ -368,7 +385,8 @@ export const SeriesDetail: React.FC<SeriesDetailProps> = ({
                   </div>
                 )}
               </div>
-            ))}
+            );
+          })}
 
           </div>
 

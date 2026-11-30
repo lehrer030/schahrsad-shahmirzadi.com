@@ -197,7 +197,7 @@ export const FurtherWorks: React.FC<FurtherWorksProps> = ({
                   onOpenLightbox(photos, pIdx);
                 }
               }}
-              className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-lg overflow-hidden border border-stone-200/90 hover:border-amber-700/80 shrink-0 group/thumb cursor-pointer shadow-2xs hover:shadow-xs transition-all"
+              className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden border border-stone-200/90 hover:border-amber-700/80 shrink-0 group/thumb cursor-pointer shadow-xs hover:shadow-md transition-all"
               title={photo.alt || `Photo ${pIdx + 1}`}
             >
               <img
@@ -319,7 +319,7 @@ export const FurtherWorks: React.FC<FurtherWorksProps> = ({
                 className="group bg-white hover:bg-stone-50/70 border border-stone-200/90 hover:border-amber-700/60 rounded-2xl p-5 sm:p-6 lg:p-7 transition-all duration-300 shadow-2xs hover:shadow-md w-full"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
-                  <div className="lg:col-span-5 flex flex-col items-center w-full max-w-xs sm:max-w-sm mx-auto">
+                  <div className="lg:col-span-5 flex flex-col items-center w-full max-w-md sm:max-w-lg lg:max-w-none mx-auto">
                     {renderPhotoBlock(work)}
                   </div>
                   <div className="lg:col-span-7 flex flex-col justify-start space-y-3.5">

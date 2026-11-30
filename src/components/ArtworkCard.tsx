@@ -116,7 +116,7 @@ export const ArtworkCard: React.FC<ArtworkCardProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
         
         {/* Left / Center Column: Image with badges positioned OUTSIDE around it */}
-        <div className="lg:col-span-5 flex flex-col items-center w-full max-w-xs sm:max-w-sm mx-auto">
+        <div className="lg:col-span-5 flex flex-col items-center w-full max-w-md sm:max-w-lg lg:max-w-none mx-auto">
           
           {/* TOP ROW: Global Lens (top-left) & AMP (strictly top-right in blau: höchste Auszeichnung) */}
           {(ampBadge || glBadge) && (
