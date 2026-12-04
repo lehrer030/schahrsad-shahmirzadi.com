@@ -80,7 +80,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
             {emails.map((em, idx) => (
               <div key={idx} className="p-3.5 sm:p-4 bg-stone-50 rounded-2xl border border-stone-200/90 flex items-center justify-between gap-3">
                 <div className="truncate">
-                  <span className="text-[10px] uppercase tracking-wider font-mono text-stone-400 block font-semibold">
+                  <span className="text-[10px] uppercase tracking-wider font-mono text-stone-600 block font-semibold">
                     {idx === 0
                       ? currentLang === 'fa'
                         ? 'ایمیل اصلی هنرمند'

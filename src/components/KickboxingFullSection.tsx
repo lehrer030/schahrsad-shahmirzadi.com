@@ -15,6 +15,7 @@ import {
   Download
 } from 'lucide-react';
 import type { Language } from '../data/photographyData';
+import { YouTubeTwoClick } from './YouTubeTwoClick';
 import { resolveAsset } from '../utils/resolveAsset';
 import { SectionHeader } from './SectionHeader';
 
@@ -1444,16 +1445,12 @@ export const KickboxingFullSection: React.FC<KickboxingFullSectionProps> = ({ cu
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {/* Video 1: Steve Barret */}
             <div className="bg-white rounded-2xl border border-stone-200/90 p-3.5 sm:p-4 shadow-xs flex flex-col justify-between space-y-3">
-              <div className="relative aspect-video w-full rounded-xl overflow-hidden bg-stone-950 border border-stone-200/80 shadow-2xs">
-                <iframe
-                  src="https://www.youtube-nocookie.com/embed/B3M_FcVURA4"
-                  title="Steve Barret – Stay With Me (Offizielles Musikvideo)"
-                  className="w-full h-full border-0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                  loading="lazy"
-                />
-              </div>
+              <YouTubeTwoClick
+                videoId="B3M_FcVURA4"
+                title="Steve Barret – Stay With Me (Offizielles Musikvideo)"
+                currentLang={currentLang}
+                externalUrl="https://www.youtube.com/watch?v=B3M_FcVURA4"
+              />
               <div className="flex items-center justify-between gap-3 px-1 pt-1">
                 <div className="space-y-0.5 min-w-0">
                   <h5 className="font-serif font-bold text-stone-900 text-sm truncate">
@@ -1478,16 +1475,12 @@ export const KickboxingFullSection: React.FC<KickboxingFullSectionProps> = ({ cu
 
             {/* Video 2: L&T Sport */}
             <div className="bg-white rounded-2xl border border-stone-200/90 p-3.5 sm:p-4 shadow-xs flex flex-col justify-between space-y-3">
-              <div className="relative aspect-video w-full rounded-xl overflow-hidden bg-stone-950 border border-stone-200/80 shadow-2xs">
-                <iframe
-                  src="https://www.youtube-nocookie.com/embed/p9cGqvKUnV8"
-                  title="L&T Sport – Ode an den Sport"
-                  className="w-full h-full border-0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                  loading="lazy"
-                />
-              </div>
+              <YouTubeTwoClick
+                videoId="p9cGqvKUnV8"
+                title="L&T Sport – Ode an den Sport"
+                currentLang={currentLang}
+                externalUrl="https://www.youtube.com/watch?v=p9cGqvKUnV8&pp=ygUQb2RlIGFuIGRlbiBzcG9ydA%3D%3D"
+              />
               <div className="flex items-center justify-between gap-3 px-1 pt-1">
                 <div className="space-y-0.5 min-w-0">
                   <h5 className="font-serif font-bold text-stone-900 text-sm truncate">
